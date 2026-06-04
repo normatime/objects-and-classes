@@ -29,4 +29,4 @@ public class Main {
         System.out.println("book2.getYearPublication() = " + book2.getYearPublication());
 
     }
-}
+}//
